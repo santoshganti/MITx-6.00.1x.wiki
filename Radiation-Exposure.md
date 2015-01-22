@@ -59,9 +59,10 @@ You should implement this function on your own machine. Open a new Canopy Python
 Test Cases to Test Your Code With. Be sure to test these on your own machine - and that you get the same output! - before running your code on this webpage!
 
 Assume that the curve function f is defined as follows:
-       `def f(x):
-         import math
-         return 10*math.e**(math.log(0.5)/5.27 * x)`
+       
+        `def f(x):
+             import math
+             return 10*math.e**(math.log(0.5)/5.27 * x)`
 
         `Test case 1:
         >>> radiationExposure(0, 5, 1)
