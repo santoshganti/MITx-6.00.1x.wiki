@@ -1,4 +1,4 @@
-``# RADIATION EXPOSURE  
+# RADIATION EXPOSURE  
 
 "Radioactive decay" is the process by which an unstable atom loses energy and emits ionizing particles - what is commonly refered to as radiation. Exposure to radiation can be dangerous and is very important to measure to ensure that one is not exposed to too terribly much of it.
 
@@ -35,22 +35,22 @@ Whether or not this will kill Sarina depends exactly on the type of radiation sh
 
 In this problem, you are asked to find the amount of radiation a person is exposed to during some period of time by completing the following function:
 
-    ` def radiationExposure(start, stop, step):
+    def radiationExposure(start, stop, step):
     
-        '''
-         Computes and returns the amount of radiation exposed
-         to between the start and stop times. Calls the 
-         function f (defined for you in the grading script)
-         to obtain the value of the function at any point.
+      '''
+        Computes and returns the amount of radiation exposed
+        to between the start and stop times. Calls the 
+        function f (defined for you in the grading script)
+        to obtain the value of the function at any point.
  
-         start: integer, the time at which exposure begins
-         stop: integer, the time at which exposure ends
-         step: float, the width of each rectangle. You can assume that
-         the step size will always partition the space evenly.
+        start: integer, the time at which exposure begins
+        stop: integer, the time at which exposure ends
+        step: float, the width of each rectangle. You can assume that
+        the step size will always partition the space evenly.
 
-         returns: float, the amount of radiation exposed to 
-         between start and stop times.
-       '''`
+        returns: float, the amount of radiation exposed to 
+        between start and stop times.
+      '''
    
 To complete this function you'll need to know what the value of the radioactive decay curve is at various points. There is a function f that will be defined for you that you can call from within your function that describes the radioactive decay curve for the problem.
 
@@ -60,27 +60,27 @@ Test Cases to Test Your Code With. Be sure to test these on your own machine - a
 
 Assume that the curve function f is defined as follows:
        
-        `def f(x):
-             import math
-             return 10*math.e**(math.log(0.5)/5.27 * x)`
+    def f(x):
+      import math
+      return 10*math.e**(math.log(0.5)/5.27 * x)`
 
-        `Test case 1:
-        >>> radiationExposure(0, 5, 1)
-        39.10318784326239`
+    Test case 1:
+      >>> radiationExposure(0, 5, 1)
+      39.10318784326239`
 
-        `Test case 2:
-        >>> radiationExposure(5, 11, 1)
-        22.94241041057671`
+    Test case 2:
+      >>> radiationExposure(5, 11, 1)
+      22.94241041057671`
 
-        `Test case 3:
-        >>> radiationExposure(0, 11, 1)
-        62.0455982538`
+    Test case 3:
+      >>> radiationExposure(0, 11, 1)
+      62.0455982538`
 
-        `Test case 4:
-        >>> radiationExposure(40, 100, 1.5)
-        0.434612356115`
+     Test case 4:
+       >>> radiationExposure(40, 100, 1.5)
+       0.434612356115`
 
-      `A note on these test cases: Your answers should be within 0.01 of the correct answer.`
+    A note on these test cases: Your answers should be within 0.01 of the correct answer.
 
 ## A Mathematical Note of Interest
 
